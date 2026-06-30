@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+body {
+  font-family: poppins;
+  background-color: #161513;
+  color: #ffffff;
+}
+
+header {
+  background-color: #343434;
+}
+
+nav {
+  display: flex;
+  width: 1100px;
+  margin: 0 auto;
+}
+
+.dev {
+  font-weight: 700;
+  font-size: 25px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+}
+
+.home {
+  color: white;
+  padding-top: 25px;
+  padding-left: 500px;
+  cursor: pointer;
+}
+
+.projects {
+  color: white;
+  padding-top: 25px;
+  padding-left: 50px;
+  cursor: pointer;
+}
+.experience {
+  color: white;
+  padding-top: 25px;
+  padding-left: 50px;
+  cursor: pointer;
+}
+
+.contact {
+  color: white;
+  padding-top: 25px;
+  padding-left: 50px;
+  cursor: pointer;
+}
+
+.container {
+  width: 1100px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.myimg {
+  width: 400px;
+}
+
+.about {
+  text-align: center;
+}
+
+.headline {
+  display: inline;
+  background-color: transparent;
+  transition: 0.2s;
+}
+
+.headline:hover {
+  text-shadow: 5px 5px 30px rgb(0, 68, 255);
+  font-size: 60px;
+  color: rgb(119, 0, 255);
+}
+
+.thoughts {
+  margin: 0 auto;
+  padding-top: 50px;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.button-1 {
+  background-color: white;
+  padding: 10px 15px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 25px;
+  margin-right: 50px;
+  margin-top: 50px;
+  transition: box-shadow 0.07s;
+  cursor: pointer;
+}
+
+.button-1:hover {
+  box-shadow: 0px 0px 20px rgb(255, 255, 255);
+}
+
+.button-2 {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  padding: 10px 15px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Arial, Helvetica, sans-serif;
+  border-color: white;
+  border-radius: 25px;
+  margin-right: 50px;
+  margin-top: 30px;
+  transition: box-shadow 0.07s;
+  cursor: pointer;
+}
+
+.button-2:hover {
+  box-shadow: 0px 0px 20px rgb(255, 255, 255);
+}
+
+.experience-with {
+  text-align: center;
+  padding-top: 75px;
+  font-size: 15px;
+  color: rgb(198, 198, 198);
+  text-shadow: 1px 1px 20px rgb(198, 198, 198);
+}
+
+.experience-with-lang {
+  display: flex;
+  width: 500px;
+  justify-content: space-between;
+  margin: 50px auto 0;
+  cursor: pointer;
+}
+
+.experience-with-lang img {
+  width: 42px;
+}
+
+.htmlicon,
+.cssicon,
+.cicon,
+.javaicon {
+  transition: 0.3s;
+}
+
+.htmlicon:hover,
+.cssicon:hover,
+.cicon:hover,
+.javaicon:hover {
+  transform: scale(1.5);
+}
+
+.heading-1 {
+  text-align: center;
+  font-size: 30px;
+}
+
+.heading-project {
+  color: rgb(255, 149, 0);
+  text-shadow: 1px 1px 20px rgb(255, 149, 0);
+}
+
+.projects12 {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+}
+
+.project-1 {
+  width: 350px;
+  margin-left: 300px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+.project-1:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgb(255, 0, 195);
+}
+
+.project-title {
+  width: 350px;
+  margin-left: 300px;
+  font-size: 15px;
+  margin-top: 5px;
+  transition: 0.4s ease;
+  text-shadow: 1px 1px 30px rgb(255, 255, 255);
+  background-color: transparent;
+  transition: 0.4s ease;
+}
+
+.project-title:hover {
+  transform: scale(1.05);
+  text-shadow: rgb(255, 0, 225);
+  color: rgb(255, 103, 255);
+}
+
+.click {
+  font-size: 13px;
+  font-color: white;
+}
+
+.click1-link {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.project-2 {
+  width: 350px;
+  margin-left: 850px;
+  margin-top: -400px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+.project-2:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+.project-title-2 {
+  width: 350px;
+  margin-left: 850px;
+  font-size: 15px;
+  margin-top: 5px;
+  transition: 0.4s ease;
+  text-shadow: 1px 1px 30px rgb(255, 255, 255);
+  background-color: transparent;
+  transition: 0.4s ease;
+}
+
+.project-title-2:hover {
+  transform: scale(1.05);
+  text-shadow: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+}
+
+.click2 {
+  font-size: 13px;
+}
+
+.click2-link {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.aboutme {
+  text-align: center;
+  margin-top: 125px;
+  color: #5badff;
+  text-shadow: 1px 1px 20px rgb(104, 104, 255);
+}
+
+.para-aboutme {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 20px;
+  transition: 0.25s;
+}
+.para-aboutme:hover {
+  color: #5badff;
+  text-shadow: 1px 1px 20px rgb(104, 104, 255);
+  font-size: 30px;
+}
+
+.para-aboutmefull {
+  padding-bottom: 100px;
+  font-size: 18px;
+  font-weight: 200;
+  text-align: center;
+  margin: 60px;
+}
+
+.container-contact {
+  background-color: #343434;
+  height: 400px;
+}
+
+.contact-1 {
+  text-align: center;
+  padding-left: 0px;
+  color: rgb(195, 14, 255);
+  text-shadow: 1px 1px 20px rgb(195, 14, 255);
+  font-size: 30px;
+  padding-top: 20px;
+}
+
+.contact-para {
+  padding-bottom: 100px;
+  font-size: 15px;
+  font-weight: 200;
+  text-align: center;
+  margin: 20px 300px;
+  line-width: 1.6;
+}
+
+.mail {
+  font-size: 17px;
+  text-align: center;
+  margin-top: -60px;
+}
+
+.mailicon {
+  height: 40px;
+  margin-left: 560px;
+  margin-top: -50px;
+}
+
+.linkedinlogo {
+  width: 35px;
+  margin-top: 70px;
+  margin-left: 730px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.linkedinlogo:hover {
+  width: 45px;
+  box-shadow: 0 0 20px rgb(36, 157, 255);
+}
+
+.githublogo {
+  width: 35px;
+  margin-top: 8px;
+  margin-left: 730px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.githublogo:hover {
+  width: 45px;
+  box-shadow: 0 0 20px rgb(89, 89, 89);
+}
+
+.tooltip1 {
+  color: red;
+}
